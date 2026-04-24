@@ -19,6 +19,9 @@ Models/Graph Methods Used:
     ├── Sunstone Data for UVA.csv
 └── README.md
 
+## Repository/code Structure
+This Repo consists of three folders. The files for reference contains our data preprocessing and feature engineering steps. We have saved our work into pickle files that are loaded into the files located in files_to_run folder. The files_to_run folder consists of 3 independents jupiter notebooks that present EDA, ML modeling, and knowledge base work.
+
 ## How to Run
 
 ### Requirements
@@ -58,6 +61,8 @@ pip install xgboost scikit-learn pandas numpy matplotlib seaborn networkx torch
 notebooks/Capstone_EDA.ipynb
 notebooks/Capstone_Model_Building.ipynb
 ```
+
+
 
 ## Data
 De-identified patient claims data included in the repo. There are multiple rows per patient as it covers each patient's visits over the 2 years. When you run the code, it will automatically do the data preprocessing to group by sunstone ID. 
