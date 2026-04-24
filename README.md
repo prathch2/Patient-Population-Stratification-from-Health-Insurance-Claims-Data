@@ -1,6 +1,11 @@
 # Patient-Population-Stratification-from-Health-Insurance-Claims-Data
 This is a group effort in fulfillment of the UVA School of Data Science Capstone Project.
 
+
+## Repository/code Structure
+This repo consists of three folders. The files for reference contains our data preprocessing and feature engineering steps. We have saved our work into pickle files that are loaded into the files located in files_to_run folder. The files_to_run folder consists of 3 independents jupiter notebooks that present EDA, ML modeling, and knowledge base work.
+
+
 ## Overview
 Our project focuses on taking health insurance data and predicting the risk class of the patient to support clinical decision making. We worked with Sunstone Health and aimed to create a scalable risk prediction pipeline that can flag patients at elevated risk (including events such as cardiac arrest) so clinicians and care teams can intervene sooner with preventative monitoring and treatment. The output will be an interpretable risk score that supports decision-making for key stakeholders such as insurers, healthcare systems, self-insured employers, care management vendors, and life sciences organizations. The pipeline includes general data processing, feature engineering, model building, hyperparameter tuning, and test set evaluation. 
 
@@ -10,7 +15,7 @@ Models/Graph Methods Used:
 1. Logistic Regression (with regularization tuning)
 2. XGBoost (with threshold tuning)
 3. Graph Neural Network (GNN)
-4. Knowledge Based Graphs
+4. Knowledge Base
 
 ├── notebooks/
 │   ├── Capstone_EDA.ipynb      # XGBoost training pipeline
@@ -18,9 +23,6 @@ Models/Graph Methods Used:
 ├── data/                              # Input data (not included, see below)
     ├── Sunstone Data for UVA.csv
 └── README.md
-
-## Repository/code Structure
-This Repo consists of three folders. The files for reference contains our data preprocessing and feature engineering steps. We have saved our work into pickle files that are loaded into the files located in files_to_run folder. The files_to_run folder consists of 3 independents jupiter notebooks that present EDA, ML modeling, and knowledge base work.
 
 ## How to Run
 
