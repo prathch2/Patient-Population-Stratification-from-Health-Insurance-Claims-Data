@@ -17,12 +17,6 @@ Models/Graph Methods Used:
 3. Graph Attention Network (GAT)
 4. Knowledge Base
 
-├── notebooks/
-│   ├── Capstone_EDA.ipynb      # XGBoost training pipeline
-│   └── Capstone_Model_Building.ipynb        # Logistic Regression training pipeline
-├── data/                              # Input data (not included, see below)
-    ├── Sunstone Data for UVA.csv
-└── README.md
 
 ## How to Run
 
