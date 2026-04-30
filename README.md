@@ -14,7 +14,7 @@ The full dataset is linked in the repo and named __. The dataset covers the hist
 Models/Graph Methods Used:
 1. Logistic Regression (with regularization tuning)
 2. XGBoost (with threshold tuning)
-3. Graph Neural Network (GNN)
+3. Graph Attention Network (GAT)
 4. Knowledge Base
 
 ├── notebooks/
